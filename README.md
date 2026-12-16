@@ -1,5 +1,12 @@
 <div align="center">
 
+<img
+  src="./assets/brand/esp32-browser-lab-logo.png"
+  alt="ESP32 浏览器实验室 Logo"
+  width="148"
+  height="148"
+/>
+
 # ESP32 浏览器实验室
 
 **打开浏览器，写下第一行 ESP32 代码，然后亲眼看到 LED 亮起。**

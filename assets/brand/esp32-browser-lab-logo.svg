@@ -1,0 +1,76 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="512"
+  height="512"
+  viewBox="0 0 512 512"
+  fill="none"
+  role="img"
+  aria-labelledby="title description"
+>
+  <title id="title">ESP32 浏览器实验室标志</title>
+  <desc id="description">
+    一枚将 ESP32 芯片与浏览器窗口结合的标志，屏幕中的绿色信号脉冲最终点亮一颗
+    LED。
+  </desc>
+
+  <!-- Application tile -->
+  <rect x="20" y="20" width="472" height="472" rx="112" fill="#0A0B0D" />
+  <rect
+    x="20"
+    y="20"
+    width="472"
+    height="472"
+    rx="112"
+    stroke="#2A3338"
+    stroke-width="8"
+  />
+
+  <!-- ESP32 pins -->
+  <g fill="#F3BB38" stroke="#0A0B0D" stroke-width="6">
+    <rect x="66" y="145" width="86" height="22" rx="11" />
+    <rect x="66" y="219" width="86" height="22" rx="11" />
+    <rect x="66" y="293" width="86" height="22" rx="11" />
+    <rect x="66" y="367" width="86" height="22" rx="11" />
+    <rect x="360" y="145" width="86" height="22" rx="11" />
+    <rect x="360" y="219" width="86" height="22" rx="11" />
+    <rect x="360" y="293" width="86" height="22" rx="11" />
+    <rect x="360" y="367" width="86" height="22" rx="11" />
+  </g>
+
+  <!-- Chip body / browser shell -->
+  <rect x="126" y="82" width="260" height="348" rx="46" fill="#F3F0E7" />
+  <path
+    d="M132 164H380"
+    stroke="#CFC8B7"
+    stroke-width="6"
+    stroke-linecap="round"
+  />
+
+  <!-- Browser chrome -->
+  <circle cx="160" cy="124" r="9" fill="#32F08C" />
+  <circle cx="188" cy="124" r="7" fill="#929A95" />
+  <circle cx="212" cy="124" r="7" fill="#929A95" />
+  <path
+    d="M246 124H348"
+    stroke="#C4BEB0"
+    stroke-width="10"
+    stroke-linecap="round"
+  />
+
+  <!-- Browser viewport / lab display -->
+  <rect x="152" y="190" width="208" height="188" rx="26" fill="#14181C" />
+
+  <!-- Blink signal -->
+  <path
+    d="M180 286H214V246H246V324H278V286H322"
+    stroke="#32F08C"
+    stroke-width="18"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- LED at the end of the signal -->
+  <circle cx="340" cy="286" r="29" fill="#32F08C" fill-opacity="0.16" />
+  <circle cx="340" cy="286" r="16" fill="#32F08C" />
+  <circle cx="340" cy="286" r="5" fill="#D5FFE7" />
+</svg>
